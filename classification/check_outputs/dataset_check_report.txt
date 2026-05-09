@@ -1,0 +1,110 @@
+===== TRAIN =====
+samples: 5717
+duplicates: 0
+missing_images: 0
+missing_annotations: 0
+class_frequency:
+  aeroplane: 328
+  bicycle: 281
+  bird: 399
+  boat: 264
+  bottle: 399
+  bus: 219
+  car: 621
+  cat: 540
+  chair: 656
+  cow: 155
+  diningtable: 318
+  dog: 636
+  horse: 238
+  motorbike: 274
+  person: 2142
+  pottedplant: 289
+  sheep: 171
+  sofa: 359
+  train: 275
+  tvmonitor: 299
+num_labels_distribution:
+  1: 3437
+  2: 1600
+  3: 530
+  4: 117
+  5: 30
+  6: 3
+cross_check mismatches by class:
+  aeroplane: 0/5716
+  bicycle: 0/5704
+  bird: 0/5713
+  boat: 0/5713
+  bottle: 0/5683
+  bus: 0/5711
+  car: 0/5686
+  cat: 0/5716
+  chair: 0/5627
+  cow: 0/5713
+  diningtable: 0/5668
+  dog: 0/5713
+  horse: 0/5716
+  motorbike: 0/5708
+  person: 0/5569
+  pottedplant: 0/5697
+  sheep: 0/5717
+  sofa: 0/5615
+  train: 0/5715
+  tvmonitor: 0/5708
+
+===== VAL =====
+samples: 5823
+duplicates: 0
+missing_images: 0
+missing_annotations: 0
+class_frequency:
+  aeroplane: 348
+  bicycle: 290
+  bird: 374
+  boat: 252
+  bottle: 369
+  bus: 211
+  car: 608
+  cat: 544
+  chair: 642
+  cow: 154
+  diningtable: 323
+  dog: 661
+  horse: 245
+  motorbike: 262
+  person: 2232
+  pottedplant: 279
+  sheep: 155
+  sofa: 336
+  train: 275
+  tvmonitor: 296
+num_labels_distribution:
+  1: 3539
+  2: 1677
+  3: 484
+  4: 105
+  5: 17
+  6: 1
+cross_check mismatches by class:
+  aeroplane: 0/5818
+  bicycle: 0/5817
+  bird: 0/5819
+  boat: 0/5819
+  bottle: 0/5795
+  bus: 0/5820
+  car: 0/5786
+  cat: 0/5820
+  chair: 0/5734
+  cow: 0/5821
+  diningtable: 0/5769
+  dog: 0/5816
+  horse: 0/5823
+  motorbike: 0/5822
+  person: 0/5684
+  pottedplant: 0/5802
+  sheep: 0/5822
+  sofa: 0/5737
+  train: 0/5819
+  tvmonitor: 0/5812
+

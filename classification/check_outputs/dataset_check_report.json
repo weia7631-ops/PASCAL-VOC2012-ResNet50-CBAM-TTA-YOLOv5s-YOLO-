@@ -1,0 +1,374 @@
+{
+  "train": {
+    "csv_integrity": {
+      "num_samples": 5717,
+      "num_duplicates": 0,
+      "duplicates": [],
+      "missing_images": [],
+      "missing_annotations": [],
+      "class_frequency": {
+        "horse": 238,
+        "person": 2142,
+        "bottle": 399,
+        "dog": 636,
+        "tvmonitor": 299,
+        "car": 621,
+        "aeroplane": 328,
+        "bicycle": 281,
+        "boat": 264,
+        "chair": 656,
+        "diningtable": 318,
+        "pottedplant": 289,
+        "train": 275,
+        "cat": 540,
+        "sofa": 359,
+        "bird": 399,
+        "sheep": 171,
+        "motorbike": 274,
+        "bus": 219,
+        "cow": 155
+      },
+      "num_labels_distribution": {
+        "2": 1600,
+        "1": 3437,
+        "3": 530,
+        "4": 117,
+        "5": 30,
+        "6": 3
+      },
+      "top_10_label_combinations": [
+        [
+          "person",
+          456
+        ],
+        [
+          "dog",
+          404
+        ],
+        [
+          "cat",
+          396
+        ],
+        [
+          "bird",
+          357
+        ],
+        [
+          "aeroplane",
+          286
+        ],
+        [
+          "car",
+          231
+        ],
+        [
+          "train",
+          179
+        ],
+        [
+          "boat",
+          152
+        ],
+        [
+          "cow",
+          122
+        ],
+        [
+          "sheep",
+          122
+        ]
+      ]
+    },
+    "cross_check_with_main": {
+      "summary_by_class": {
+        "aeroplane": {
+          "checked_non_ambiguous": 5716,
+          "ignored_ambiguous": 1,
+          "mismatch_count": 0
+        },
+        "bicycle": {
+          "checked_non_ambiguous": 5704,
+          "ignored_ambiguous": 13,
+          "mismatch_count": 0
+        },
+        "bird": {
+          "checked_non_ambiguous": 5713,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "boat": {
+          "checked_non_ambiguous": 5713,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "bottle": {
+          "checked_non_ambiguous": 5683,
+          "ignored_ambiguous": 34,
+          "mismatch_count": 0
+        },
+        "bus": {
+          "checked_non_ambiguous": 5711,
+          "ignored_ambiguous": 6,
+          "mismatch_count": 0
+        },
+        "car": {
+          "checked_non_ambiguous": 5686,
+          "ignored_ambiguous": 31,
+          "mismatch_count": 0
+        },
+        "cat": {
+          "checked_non_ambiguous": 5716,
+          "ignored_ambiguous": 1,
+          "mismatch_count": 0
+        },
+        "chair": {
+          "checked_non_ambiguous": 5627,
+          "ignored_ambiguous": 90,
+          "mismatch_count": 0
+        },
+        "cow": {
+          "checked_non_ambiguous": 5713,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "diningtable": {
+          "checked_non_ambiguous": 5668,
+          "ignored_ambiguous": 49,
+          "mismatch_count": 0
+        },
+        "dog": {
+          "checked_non_ambiguous": 5713,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "horse": {
+          "checked_non_ambiguous": 5716,
+          "ignored_ambiguous": 1,
+          "mismatch_count": 0
+        },
+        "motorbike": {
+          "checked_non_ambiguous": 5708,
+          "ignored_ambiguous": 9,
+          "mismatch_count": 0
+        },
+        "person": {
+          "checked_non_ambiguous": 5569,
+          "ignored_ambiguous": 148,
+          "mismatch_count": 0
+        },
+        "pottedplant": {
+          "checked_non_ambiguous": 5697,
+          "ignored_ambiguous": 20,
+          "mismatch_count": 0
+        },
+        "sheep": {
+          "checked_non_ambiguous": 5717,
+          "ignored_ambiguous": 0,
+          "mismatch_count": 0
+        },
+        "sofa": {
+          "checked_non_ambiguous": 5615,
+          "ignored_ambiguous": 102,
+          "mismatch_count": 0
+        },
+        "train": {
+          "checked_non_ambiguous": 5715,
+          "ignored_ambiguous": 2,
+          "mismatch_count": 0
+        },
+        "tvmonitor": {
+          "checked_non_ambiguous": 5708,
+          "ignored_ambiguous": 9,
+          "mismatch_count": 0
+        }
+      },
+      "mismatch_examples": {}
+    }
+  },
+  "val": {
+    "csv_integrity": {
+      "num_samples": 5823,
+      "num_duplicates": 0,
+      "duplicates": [],
+      "missing_images": [],
+      "missing_annotations": [],
+      "class_frequency": {
+        "tvmonitor": 296,
+        "person": 2232,
+        "train": 275,
+        "boat": 252,
+        "cow": 154,
+        "aeroplane": 348,
+        "dog": 661,
+        "car": 608,
+        "bus": 211,
+        "bottle": 369,
+        "chair": 642,
+        "diningtable": 323,
+        "pottedplant": 279,
+        "bird": 374,
+        "cat": 544,
+        "horse": 245,
+        "motorbike": 262,
+        "sheep": 155,
+        "bicycle": 290,
+        "sofa": 336
+      },
+      "num_labels_distribution": {
+        "1": 3539,
+        "2": 1677,
+        "3": 484,
+        "4": 105,
+        "5": 17,
+        "6": 1
+      },
+      "top_10_label_combinations": [
+        [
+          "person",
+          546
+        ],
+        [
+          "cat",
+          422
+        ],
+        [
+          "dog",
+          380
+        ],
+        [
+          "bird",
+          341
+        ],
+        [
+          "aeroplane",
+          267
+        ],
+        [
+          "car",
+          216
+        ],
+        [
+          "train",
+          195
+        ],
+        [
+          "boat",
+          138
+        ],
+        [
+          "horse",
+          130
+        ],
+        [
+          "sheep",
+          130
+        ]
+      ]
+    },
+    "cross_check_with_main": {
+      "summary_by_class": {
+        "aeroplane": {
+          "checked_non_ambiguous": 5818,
+          "ignored_ambiguous": 5,
+          "mismatch_count": 0
+        },
+        "bicycle": {
+          "checked_non_ambiguous": 5817,
+          "ignored_ambiguous": 6,
+          "mismatch_count": 0
+        },
+        "bird": {
+          "checked_non_ambiguous": 5819,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "boat": {
+          "checked_non_ambiguous": 5819,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "bottle": {
+          "checked_non_ambiguous": 5795,
+          "ignored_ambiguous": 28,
+          "mismatch_count": 0
+        },
+        "bus": {
+          "checked_non_ambiguous": 5820,
+          "ignored_ambiguous": 3,
+          "mismatch_count": 0
+        },
+        "car": {
+          "checked_non_ambiguous": 5786,
+          "ignored_ambiguous": 37,
+          "mismatch_count": 0
+        },
+        "cat": {
+          "checked_non_ambiguous": 5820,
+          "ignored_ambiguous": 3,
+          "mismatch_count": 0
+        },
+        "chair": {
+          "checked_non_ambiguous": 5734,
+          "ignored_ambiguous": 89,
+          "mismatch_count": 0
+        },
+        "cow": {
+          "checked_non_ambiguous": 5821,
+          "ignored_ambiguous": 2,
+          "mismatch_count": 0
+        },
+        "diningtable": {
+          "checked_non_ambiguous": 5769,
+          "ignored_ambiguous": 54,
+          "mismatch_count": 0
+        },
+        "dog": {
+          "checked_non_ambiguous": 5816,
+          "ignored_ambiguous": 7,
+          "mismatch_count": 0
+        },
+        "horse": {
+          "checked_non_ambiguous": 5823,
+          "ignored_ambiguous": 0,
+          "mismatch_count": 0
+        },
+        "motorbike": {
+          "checked_non_ambiguous": 5822,
+          "ignored_ambiguous": 1,
+          "mismatch_count": 0
+        },
+        "person": {
+          "checked_non_ambiguous": 5684,
+          "ignored_ambiguous": 139,
+          "mismatch_count": 0
+        },
+        "pottedplant": {
+          "checked_non_ambiguous": 5802,
+          "ignored_ambiguous": 21,
+          "mismatch_count": 0
+        },
+        "sheep": {
+          "checked_non_ambiguous": 5822,
+          "ignored_ambiguous": 1,
+          "mismatch_count": 0
+        },
+        "sofa": {
+          "checked_non_ambiguous": 5737,
+          "ignored_ambiguous": 86,
+          "mismatch_count": 0
+        },
+        "train": {
+          "checked_non_ambiguous": 5819,
+          "ignored_ambiguous": 4,
+          "mismatch_count": 0
+        },
+        "tvmonitor": {
+          "checked_non_ambiguous": 5812,
+          "ignored_ambiguous": 11,
+          "mismatch_count": 0
+        }
+      },
+      "mismatch_examples": {}
+    }
+  }
+}

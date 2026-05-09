@@ -1,0 +1,5 @@
+experiment_name,train_transform,image_size,optimizer,lr,scheduler,epochs,batch_size,map,val_loss,note
+baseline,Resize,224,SGD,0.01,StepLR,20,32,,,
+flip,Resize+HorizontalFlip,224,SGD,0.01,StepLR,20,32,,,
+crop_flip,RandomResizedCrop+HorizontalFlip,224,SGD,0.01,StepLR,20,32,,,
+crop_flip_color,RandomResizedCrop+HorizontalFlip+ColorJitter,224,SGD,0.01,StepLR,20,32,,,
